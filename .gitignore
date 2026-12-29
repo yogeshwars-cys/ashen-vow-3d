@@ -1,0 +1,10 @@
+# Godot's import cache, rebuilt on first import
+.godot/
+
+# Test output and scratch renders
+logs/*
+!logs/.gdignore
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+# Same line endings everywhere, so the shell scripts also run on Windows
+* text=auto eol=lf
+*.cmd text eol=crlf
+
+*.png binary
+*.jpg binary
+*.glb binary
+*.bin binary
+*.npy binary
+*.npz binary
+*.wav binary
+*.ogg binary
+*.exe binary
