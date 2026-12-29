@@ -5,6 +5,9 @@ kind voice. It has sent you to Castle Indrel to end a cult. An opening ride, fou
 
 ## Play
 
+**First time after downloading:** open the folder once in the Godot 4.7.2 editor, or run
+`godot --headless --path . --import`, and let it finish (a few minutes). The game does not start before that.
+
 Double-click `AshenVow3D.exe`. It opens this folder with Godot 4.7.2 from `D:\Tools\Godot` (set `GODOT_BIN` to use
 another copy), so it needs Godot on the machine. To make a stand-alone build, install Godot's export templates and
 export from the editor.
